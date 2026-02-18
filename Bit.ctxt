@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Bit
+comment1.params=val
+comment1.target=Bit(int)
+comment1.text=\r\n\ Bit\ constructor\r\n\ @param\ val\ -\ value\ of\ bit,\ can\ only\ be\ 1\ or\ 0\r\n
+comment2.params=
+comment2.target=int\ getValue()
+comment2.text=\r\n\ Accessor\ for\ value\ instance\ variable\r\n\ @return\ int\ value\ instance\ variable\r\n
+comment3.params=val
+comment3.target=void\ setValue(int)
+comment3.text=\r\n\ Mutator\ for\ value\ instance\ variable\r\n\ @param\ val\ -\ changes\ value\ instance\ variable\ to\ the\ value\ of\ this\ variable,\ can\ only\ be\ 1\ or\ 0\r\n
+comment4.params=b
+comment4.target=Bit\ add(Bit)
+comment4.text=\r\n\ Adds\ 2\ bits\ together\r\n\ @param\ b\ -\ bit\ that\ is\ being\ added\ to\ current\ bit\r\n\ @return\ bit\ remainder/carry\ after\ addition\r\n
+comment5.params=b\ c
+comment5.target=Bit\ add(Bit,\ Bit)
+comment5.text=\r\n\ Adds\ 3\ bits\ together\r\n\ @param\ b\ -\ 1st\ bit\ that\ is\ being\ added\ to\ current\ bit\r\n\ @param\ c\ -\ 2nd\ bit\ that\ is\ being\ added\ to\ current\ bit\r\n\ @return\ bit\ remainder/carry\ after\ addition\r\n
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\r\n\ Converts\ bit\ to\ string\r\n\ @return\ String\ value\ of\ bit\r\n
+numComments=7
